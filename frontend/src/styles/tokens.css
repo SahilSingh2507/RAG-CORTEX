@@ -1,0 +1,71 @@
+/* Apple-Inspired Dual Theme Token System (Light + Dark) */
+:root,
+:root[data-theme='dark'] {
+  --bg-canvas: #090a0d;
+  --bg-surface: #12141a;
+  --bg-elevated: #191c24;
+  --bg-interactive: #212631;
+  --bg-glass: rgba(18, 20, 26, 0.78);
+
+  --border-subtle: rgba(255, 255, 255, 0.09);
+  --border-default: rgba(255, 255, 255, 0.16);
+  --border-strong: rgba(255, 255, 255, 0.26);
+
+  --text-primary: #f5f5f7;
+  --text-secondary: #a1a1a6;
+  --text-muted: #6e6e73;
+
+  --accent-primary: #2997ff;
+  --accent-primary-hover: #47a8ff;
+  --accent-primary-soft: rgba(41, 151, 255, 0.14);
+  --accent-emerald: #30d158;
+  --accent-emerald-soft: rgba(48, 209, 88, 0.14);
+  --accent-amber: #ffd60a;
+  --accent-amber-soft: rgba(255, 214, 10, 0.14);
+  --accent-rose: #ff453a;
+  --accent-rose-soft: rgba(255, 69, 58, 0.14);
+
+  --shadow-card: 0 12px 36px -18px rgba(0, 0, 0, 0.75);
+  --shadow-elevated: 0 24px 60px -20px rgba(0, 0, 0, 0.85);
+  --grid-line: rgba(255, 255, 255, 0.03);
+  --hero-glow: radial-gradient(60% 50% at 50% 0%, rgba(41, 151, 255, 0.14), transparent 72%);
+}
+
+:root[data-theme='light'] {
+  --bg-canvas: #f5f5f7;
+  --bg-surface: #ffffff;
+  --bg-elevated: #fbfbfd;
+  --bg-interactive: #eceef2;
+  --bg-glass: rgba(255, 255, 255, 0.82);
+
+  --border-subtle: rgba(0, 0, 0, 0.07);
+  --border-default: rgba(0, 0, 0, 0.13);
+  --border-strong: rgba(0, 0, 0, 0.22);
+
+  --text-primary: #1d1d1f;
+  --text-secondary: #515154;
+  --text-muted: #86868b;
+
+  --accent-primary: #0071e3;
+  --accent-primary-hover: #0077ed;
+  --accent-primary-soft: rgba(0, 113, 227, 0.1);
+  --accent-emerald: #1c8c3d;
+  --accent-emerald-soft: rgba(28, 140, 61, 0.1);
+  --accent-amber: #b25e09;
+  --accent-amber-soft: rgba(178, 94, 9, 0.1);
+  --accent-rose: #d92b20;
+  --accent-rose-soft: rgba(217, 43, 32, 0.1);
+
+  --shadow-card: 0 8px 30px -14px rgba(0, 0, 0, 0.08);
+  --shadow-elevated: 0 22px 50px -18px rgba(0, 0, 0, 0.14);
+  --grid-line: rgba(0, 0, 0, 0.035);
+  --hero-glow: radial-gradient(60% 50% at 50% 0%, rgba(0, 113, 227, 0.09), transparent 72%);
+}
+
+:root {
+  --font-display: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Space Grotesk', 'Inter', system-ui, sans-serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --ease-apple: cubic-bezier(0.22, 1, 0.36, 1);
+}

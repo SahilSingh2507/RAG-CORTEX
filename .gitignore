@@ -1,0 +1,32 @@
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+backend/.env
+
+# Dependencies
+node_modules/
+frontend/node_modules/
+.venv/
+backend/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build & Test artifacts
+frontend/dist/
+frontend/coverage/
+.pytest_cache/
+htmlcov/
+
+# Local vector store & uploaded documents
+backend/data/
+backend/uploads/
+*.sqlite3
+*.db
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+*.log
